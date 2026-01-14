@@ -10,7 +10,9 @@
   },
   "dependencies": {
     "babel-plugin-react-compiler": "^1.0.0",
+    "mongodb": "^7.0.0",
     "next": "16.1.1",
+    "posthog-js": "^1.319.0",
     "react": "19.2.3",
     "react-dom": "19.2.3"
   },
